@@ -1,0 +1,83 @@
+# 📚 Bitácora de Aprendizaje - [Tu Nombre Completo]
+**Objetivo Profesional:** Roles de Infraestructura/Seguridad (Admin Linux / SOC Nivel 1)  
+**Fecha de Inicio:** [DD/MM/AAAA]  
+**Ubicación:** Argentina  
+**Horas Semanales:** ~11-12 horas  
+
+---
+
+## 🎯 Estado Actual
+| Métrica | Valor |
+|---------|-------|
+| Semanas Completadas | 0 |
+| Horas Totales Acumuladas | 0 |
+| Certificaciones | Ninguna |
+| Proyectos en GitHub | 0 |
+
+---
+
+## 📋 Plan de Estudios General
+| Fase | Tema | Duración Estimada | Estado |
+|------|------|-------------------|--------|
+| 1 | Fundamentos Linux (Terminal) | 4 semanas | ⏳ Pendiente |
+| 2 | Redes Fundamentales (TCP/IP) | 4 semanas | ⏳ Pendiente |
+| 3 | Servicios y Servidores | 4 semanas | ⏳ Pendiente |
+| 4 | Scripting Bash Básico | 4 semanas | ⏳ Pendiente |
+| 5 | Introducción a Seguridad | 4 semanas | ⏳ Pendiente |
+| 6 | Preparación para Búsqueda | 4 semanas | ⏳ Pendiente |
+
+---
+
+## 📅 Registro Semanal
+
+### Semana 1: [Fecha de inicio] - [Fecha de fin]
+**Temas Cubiertos:**
+- [ ] Instalación de Ubuntu Server en VirtualBox
+- [ ] Comandos básicos: ls, cd, mkdir, touch, chmod, chown
+- [ ] Conceptos de red: IP, DNS, Puertos
+
+**Recursos Utilizados:**
+- [Linux Journey](https://linuxjourney.com/) - Sección Command Line
+- [Video/Canal específico]
+
+**Logros:**
+- ✅ [Tarea completada 1]
+- ✅ [Tarea completada 2]
+
+**Dificultades Encontradas:**
+- [Describe problemas técnicos y cómo los resolviste]
+
+**Examen Semanal:**
+| Pregunta | Respuesta | Resultado |
+|----------|-----------|-----------|
+| 1 | [Tu respuesta] | ✅/❌ |
+| 2 | [Tu respuesta] | ✅/❌ |
+
+**Notas del Instructor:**
+- [Copiar feedback recibido]
+
+**Próximos Pasos:**
+- [Lo que viene la próxima semana]
+
+---
+
+## 💼 Portafolio de Proyectos
+| Proyecto | Descripción | Tecnologías | Link GitHub |
+|----------|-------------|-------------|-------------|
+| Servidor Web Linux | Configuración Apache en VM | Linux, Apache | [link] |
+| Scripts Bash | Automatización de backups | Bash | [link] |
+
+---
+
+## 📈 Métricas de Progreso Mensual
+| Mes | Temas Completados | Proyectos | Horas Totales | Observaciones |
+|-----|-------------------|-----------|---------------|---------------|
+| Mes 1 | | | | |
+| Mes 2 | | | | |
+
+---
+
+## 📞 Contacto Profesional
+- **LinkedIn:** [tu-link]
+- **GitHub:** [tu-link]
+- **Email:** [tu-email]
